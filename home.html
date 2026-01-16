@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="C.css">
+    <title>Document</title>
+</head>
+<style>
+table, th, td {
+  border:1px solid black;
+}
+</style>
+<body>
+<h1> Welcome to Home Page </h1>
+    <p> Your Grade: A </p>
+    <button onclick="location.href='index.html'"> submit </button>
+    <p> have a nice day </p>
+    <p> this is an article section with ordered list </p>
+    <ul>
+        <li> Introduction </li>
+        <li> Details </li>
+        <li> Summary </li>
+    </ul>
+<h1> Contact Form </h1>
+<form action="/submit_form" method="post">
+    <label for="name"> Name: </label>
+    <input type="text" id="name" name="name" required>
+    <br><br>
+    <label for="email"> Email: </label>
+    <input type="email" id="email" name="email" required>
+    <br><br>
+    <label for="message"> Message: </label>
+    <br>
+    <textarea id="message" name="message" rows="4" cols="50" required></textarea>
+    <br><br>
+    <input type="submit" value="Send">
+</form>
+<table> <tr>
+    <th>Student Name</th>
+    <th>ID</th>
+    <th>Grade</th>
+  </tr>
+  <tr>
+    <td>Alfreds Futterkiste</td>
+    <td>122324</td>
+    <td>A</td>
+  </tr>
+  <tr>
+    <td>Tran</td>
+    <td>122325</td>
+    <td>B</td>
+  </tr>
+  <tr>
+    <td>Bao</td>
+    <td>122990</td>
+    <td>C</td>
+  </tr>
+</table>  
+
+</body>
+</html>
