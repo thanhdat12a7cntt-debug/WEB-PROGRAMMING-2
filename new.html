@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COMP1779 - JavaScript Tutorial</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Calculator</h1>
+    <div class="Container">
+        <form>
+            <label for="input1">input1:</label><br>
+            <input type="text" id="input1" name="input1"><br>
+            <label for="input2">input 2:</label><br>
+            <input type="text" id="input2" name="input2"> <button type="button" onclick="resetFields()">Reset</button> 
+           
+            
+            
+            <div id="results">The Result is:</div><br>
+           <button type="button" onclick="calculateArea()">Calculate Area</button>
+           <button type="button" onclick="calculatePerimeter()">Calculate Perimeter</button>
+              <button type="button" onclick="calculateAverage()">Calculate Average</button>
+              <br>
+              <br>
+                <button type="button" onclick="calculateBMI()">Calculate BMI</button>
+                <button type="button" onclick="calculateTotalMinutes()">Calculate Total Minutes</button>
+                <button type="button" onclick="findMaxValue()">Find Max Value</button>
+                
+        </form>
+    </div>
+    <script>
+        // JavaScript code will go here
+        function calculateArea() {
+            var input1 = document.getElementById("input1").value;
+            var input2 = document.getElementById("input2").value;
+            var area = input1 * input2;
+            document.getElementById("results").innerHTML = "The area is: " + area;
+            
+        }
+        function calculatePerimeter() {
+            var input1 = document.getElementById("input1").value;
+            var input2 = document.getElementById("input2").value;
+            var perimeter = 2 * (parseFloat(input1) + parseFloat(input2));
+            document.getElementById("results").innerHTML = "The perimeter is: " + perimeter;
+        }
+        function calculateAverage() {
+            var input1 = parseFloat(document.getElementById("input1").value);
+            var input2 = parseFloat(document.getElementById("input2").value);
+            var average = (input1 + input2) / 2;
+            document.getElementById("results").innerHTML = "The average is: " + average;
+        }
+        function calculateBMI() {
+            var weight = parseFloat(document.getElementById("input1").value);
+            var height = parseFloat(document.getElementById("input2").value) / 100; // convert cm to m
+            var bmi = weight / (height * height);
+            document.getElementById("results").innerHTML = "The BMI is: " + bmi.toFixed(2);
+        }
+        function calculateTotalMinutes() {
+            var hours = parseInt(document.getElementById("input1").value);
+            var minutes = parseInt(document.getElementById("input2").value);
+            var totalMinutes = (hours * 60) + minutes;
+            document.getElementById("results").innerHTML = "Total minutes: " + totalMinutes;
+        }
+        function findMaxValue() {
+            var input1 = parseFloat(document.getElementById("input1").value);
+            var input2 = parseFloat(document.getElementById("input2").value);
+            var maxValue = Math.max(input1, input2);
+            document.getElementById("results").innerHTML = "The maximum value is: " + maxValue;
+        }
+        function resetFields() {
+            document.getElementById("input1").value = "";
+            document.getElementById("input2").value = "";
+        }
+
+    </script>
+</body>
+</html>
